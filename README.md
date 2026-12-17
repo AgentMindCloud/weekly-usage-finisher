@@ -23,8 +23,14 @@ Public documentation and ideas for the **Weekly Usage Finisher** Grok Bot.
 - Light mode: bright off-white cards, high contrast.
 - Dark mode: navy/teal with refined accents.
 
-## How to suggest improvements
-Open an Issue or edit `ideas.md`. The bot (or future template updates) can check this repo and propose approved improvements to the owner. The owner always decides. The bot never auto-modifies its own core rules or the 99%/100% hard stop.
+## Suggest a feature
+Want a feature? Just message Weekly Usage Finisher and say:
+
+`suggestion: your idea here`
+
+The bot saves it to a private “Feature Requests” note for the owner. You can also open a GitHub Issue or edit `ideas.md`.
+
+The owner always decides. The bot never auto-modifies its own core rules or the 99%/100% hard stop.
 
 ## License
 MIT — see LICENSE.
