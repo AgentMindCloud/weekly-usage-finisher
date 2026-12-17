@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.2 — 2026-12-17
+- Added in-bot feature request collection. Users can message the bot with “suggestion: …” and it saves the idea to a private Feature Requests note for the owner.
+
 ## v1.1 — 2026-12-17
 - Fixed light mode to be a true bright theme with high contrast.
 - Added refined beautiful accents (teal, soft cyan, better residual highlight) in both modes.
