@@ -1,5 +1,7 @@
 # Weekly Usage Finisher
 
+![WEEKLY USAGE FINISHER BOT](banner.jpg)
+
 Public documentation and ideas for the **Weekly Usage Finisher** Grok Bot.
 
 ## What it does
