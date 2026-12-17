@@ -17,16 +17,17 @@ A precise, propose-only skill for finishing the shared weekly Grok usage pool pr
 - Only proposes tasks if the owner says yes.
 - Never messages earlier than 48 hours unless the owner explicitly asks to start sooner.
 
-## Residual ideas (always available near end of week)
+## Residual tasks (10 ready jobs)
 
-When residual is high and the owner approves recommendations, show at least these four ideas with green click-to-action buttons:
+When residual is high and the owner approves recommendations, show the full set of 10 residual tasks from the Residual Task Catalog, each with approximate effort size and a green click-to-action button.
 
-1. Weekly research digest from recent chats
-2. Draft unfinished project outlines
-3. Organize notes into action lists
-4. Generate a short set of social drafts
+## Supporting skills
 
-Each idea has a green “Add this task for the usage finisher” button that adds it to the residual queue.
+- Residual Task Catalog
+- Residual Task Sizing
+- Usage Pattern Learner
+- Clean Handoff / Final Report
+- Owner Preference Memory
 
 ## After reset
 

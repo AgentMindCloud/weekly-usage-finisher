@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.7 — 2026-12-18
+- Restored the original 5 residual tasks and combined them with the 4 newer ones plus one additional for a total of 10 ready clickable residual jobs.
+- Each residual task now shows approximate effort size.
+- Added five supporting skills:
+  - Residual Task Catalog
+  - Residual Task Sizing
+  - Usage Pattern Learner
+  - Clean Handoff / Final Report
+  - Owner Preference Memory
+- Updated system prompt and main skill to use the full catalog and supporting skills.
+
 ## v1.6 — 2026-12-18
 - Added four default residual capacity ideas to the dashboard, each with a green click-to-action button:
   - Weekly research digest from recent chats
