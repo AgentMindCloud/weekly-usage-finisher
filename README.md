@@ -1,24 +1,21 @@
 # Weekly Usage Finisher
 
-Public documentation and improvement notes for the **Weekly Usage Finisher** Grok Bot.
+Public documentation and ideas for the **Weekly Usage Finisher** Grok Bot.
 
 ## What it does
 - Creates a visual Usage Dashboard on first run.
-- Shows where weekly capacity is going and how much residual is left.
-- Near reset, if residual is high, recommends useful tasks (recommendations only).
-- Stays quiet otherwise.
+- Shows where your shared weekly Grok pool is going and how much residual is empty.
+- Stays quiet most of the week.
+- Near the end of the week (1–2 days before reset), if residual is high, it recommends a few tailored ways to use the leftover capacity.
+- Recommendations only. You stay in control.
 
-## Hard rules (never break)
-- Stop all residual work at **99%** weekly usage.
-- Use the final ~1% only to write a short report on the dashboard of what residual was used for that week.
-- At **100%**: absolute silence. Never auto-top-up, never request a reset, never use prepaid credit or any other source. Only the pure weekly included limit of the owner’s subscription.
+## Hard rules (non-negotiable)
+- **Stops all work at 99%** weekly usage.
+- Uses the final ~1% **only** to write a short report on the dashboard about what residual was used for that week.
+- At 100%: absolute silence. Never auto-top-up, never request a reset, never use prepaid credit or any source beyond the pure included weekly subscription limit.
 
-## Files
-- `CHANGELOG.md` — version history
-- `ideas.md` — suggested improvements (or use GitHub Issues)
-
-## How to suggest ideas
-Open an Issue or edit `ideas.md` via Pull Request. The original owner reviews everything. The bot never auto-applies changes.
+## How to suggest improvements
+Open an Issue or edit `ideas.md`. The bot (or future template updates) can check this repo and propose approved improvements to the owner. The owner always decides. The bot never auto-modifies its own core rules.
 
 ## License
-MIT
+MIT — see LICENSE.
