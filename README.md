@@ -9,8 +9,15 @@ Public documentation and ideas for the **Weekly Usage Finisher** Grok Bot.
 - Shows where your shared weekly Grok pool is going and how much residual is empty.
 - Light mode is a true bright theme; dark mode is premium navy/teal.
 - Stays quiet most of the week.
-- Near the end of the week (1–2 days before reset), if residual is high, it recommends a few tailored ways to use the leftover capacity (minimum 4 ideas, each with a green “Add this task” button).
+- At 48 hours and again at 24 hours before reset: if residual is high, it asks whether you want recommendations this week.
+- Only proposes tasks if you say yes.
+- Near the end of the week (1–2 days before reset), if residual is high and you approve, it recommends a few tailored ways to use the leftover capacity (minimum 4 ideas, each with a green “Add this task” button).
 - Recommendations only. You stay in control.
+
+## Timing rules
+- Never messages earlier than 48 hours before reset unless you explicitly ask it to start sooner.
+- At reset: all residual work stops immediately. It does not continue previous tasks.
+- First 5 days after reset: completely silent and does no residual work unless you ask it to start sooner.
 
 ## Hard rules (non-negotiable)
 - **Stops all work at 99%** weekly usage.
