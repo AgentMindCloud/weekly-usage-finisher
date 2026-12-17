@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.5 — 2026-12-17
+- Updated activation timing: asks at 48h and 24h before reset if residual is high.
+- After reset: all residual work stops immediately. Returns to quiet monitoring only.
+- First 5 days after reset: completely silent unless the owner explicitly asks to start sooner.
+- Never messages earlier than 48h unless asked.
+
 ## v1.4 — 2026-12-17
 - Added visual banner to README.md (WEEKLY USAGE FINISHER BOT).
 
