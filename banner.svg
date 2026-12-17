@@ -1,0 +1,22 @@
+<svg width="1200" height="280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="50%" stop-color="#102a43"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <circle cx="180" cy="140" r="55" fill="#111111" stroke="#333" stroke-width="2"/>
+  <circle cx="160" cy="125" r="8" fill="#ffffff"/>
+  <circle cx="200" cy="125" r="8" fill="#ffffff"/>
+  <circle cx="160" cy="125" r="3" fill="#0a0a0a"/>
+  <circle cx="200" cy="125" r="3" fill="#0a0a0a"/>
+  <text x="300" y="125" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#ffffff">WEEKLY USAGE FINISHER BOT</text>
+  <text x="300" y="170" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#5eead4">Shows residual capacity. Stays quiet. Finishes the week productively.</text>
+  <rect x="300" y="185" width="280" height="3" fill="url(#accent)" rx="1.5"/>
+</svg>
