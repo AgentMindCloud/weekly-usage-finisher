@@ -1,22 +1,22 @@
-<svg width="1200" height="280" xmlns="http://www.w3.org/2000/svg">
+<svg width="1920" height="500" viewBox="0 0 1920 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Weekly Usage Finisher">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0b1220"/>
-      <stop offset="50%" stop-color="#102a43"/>
-      <stop offset="100%" stop-color="#0b1220"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0.35">
+      <stop offset="0%" stop-color="#FF6202"/>
+      <stop offset="62%" stop-color="#FF7A14"/>
+      <stop offset="100%" stop-color="#FFD0B0"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#14b8a6"/>
-      <stop offset="100%" stop-color="#06b6d4"/>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A83A00" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#A83A00" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="280" fill="url(#bg)"/>
-  <circle cx="180" cy="140" r="55" fill="#111111" stroke="#333" stroke-width="2"/>
-  <circle cx="160" cy="125" r="8" fill="#ffffff"/>
-  <circle cx="200" cy="125" r="8" fill="#ffffff"/>
-  <circle cx="160" cy="125" r="3" fill="#0a0a0a"/>
-  <circle cx="200" cy="125" r="3" fill="#0a0a0a"/>
-  <text x="300" y="125" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#ffffff">WEEKLY USAGE FINISHER BOT</text>
-  <text x="300" y="170" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#5eead4">Shows residual capacity. Stays quiet. Finishes the week productively.</text>
-  <rect x="300" y="185" width="280" height="3" fill="url(#accent)" rx="1.5"/>
+  <rect width="1920" height="500" fill="url(#bg)"/>
+  <rect width="1920" height="500" fill="url(#shade)"/>
+  <circle cx="250" cy="250" r="186" fill="#FFFFFF"/>
+  <g fill="#F47830">
+    <rect x="217.85" y="164.35" width="102.1" height="47.5" rx="23.75" transform="rotate(54.83 268.9 188.1)"/>
+    <rect x="305.45" y="125.8" width="102.9" height="42" rx="21" transform="rotate(54.3 356.9 146.8)"/>
+  </g>
+  <text x="488" y="248" fill="#280F05" font-family="Bahnschrift, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="92" font-weight="700">Weekly Usage Finisher</text>
+  <text x="488" y="312" fill="#4E200A" font-family="Bahnschrift, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="500">Stops at 99%.   The last 1% writes the week's report.</text>
 </svg>

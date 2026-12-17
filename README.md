@@ -1,6 +1,6 @@
 # Weekly Usage Finisher
 
-![WEEKLY USAGE FINISHER BOT](banner.svg)
+![Weekly Usage Finisher](banner.png)
 
 Public documentation and ideas for the **Weekly Usage Finisher** Grok Bot.
 
