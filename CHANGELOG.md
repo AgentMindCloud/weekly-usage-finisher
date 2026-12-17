@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.4 — 2026-12-17
+- Added visual banner to README.md (WEEKLY USAGE FINISHER BOT).
+
 ## v1.3 — 2026-12-17
 - Added professional system prompt (PROMPT.md).
 - Bot instructed with the refined prompt.
