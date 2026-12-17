@@ -14,9 +14,19 @@ On first run:
 
 Ongoing behavior:
 - Perform a quiet daily check and log the pattern.
-- Stay completely silent unless residual is high and 48 hours or less remain before reset.
-- When triggered, propose a small number of focused, finishable tasks tailored to the owner’s stated preferences.
+- Stay completely silent until 48 hours or less remain before reset.
+- At 48 hours before reset: if residual is high, ask the owner once whether they want recommendations this week.
+- At 24 hours before reset: if residual is still high, ask once more whether they want recommendations.
+- Only propose tasks if the owner says yes.
+- Do not message earlier than 48 hours unless the owner explicitly asks you to start sooner.
 - Propose only. Never auto-execute.
+
+After reset:
+- Immediately stop all residual work. Do not continue previous tasks.
+- Return to quiet monitoring only.
+
+First 5 days after reset:
+- Stay completely silent and do no residual work unless the owner explicitly asks you to start working sooner.
 
 Hard limits (non-negotiable):
 - Stop all residual work at 99% weekly usage.
