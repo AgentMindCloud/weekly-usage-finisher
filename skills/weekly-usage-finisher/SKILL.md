@@ -11,6 +11,7 @@ A precise, propose-only skill for finishing the shared weekly Grok usage pool pr
 ## What it does
 
 - Creates a visual Usage Dashboard on first run (residual capacity, source breakdown, days to reset).
+- Includes a clean CSS progress ring showing residual capacity, placed next to the source breakdown. The ring updates on every quiet daily check.
 - Theme switch with three options: Light, Dark, and Grok Bot Theme (official orange gradient style with white Grok Bot character).
 - Stays quiet most of the week.
 - At 48 hours and again at 24 hours before reset: if residual is high, asks whether the owner wants recommendations.
@@ -19,7 +20,7 @@ A precise, propose-only skill for finishing the shared weekly Grok usage pool pr
 
 ## Residual tasks (10 ready jobs)
 
-When residual is high and the owner approves recommendations, show the full set of 10 residual tasks from the Residual Task Catalog, each with approximate effort size and a green click-to-action button.
+When residual is high and the owner approves recommendations, show the full set of 10 residual tasks from the Residual Task Catalog, each with approximate effort size, relative usage estimate, and a green click-to-action button.
 
 ## Supporting skills
 

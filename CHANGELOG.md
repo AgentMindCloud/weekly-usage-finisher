@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.9 — 2026-12-18
+- Added a clean CSS progress ring for residual capacity on the Usage Dashboard.
+- The ring sits next to the source breakdown and updates on every quiet daily check.
+- Keeps the visualization fully inside Grok Bot Pages with no external dependencies.
+
 ## v1.8 — 2026-12-18
 - Improved residual ideas section UI:
   - Moved the brainstorm text lower and made it significantly larger and more visible.

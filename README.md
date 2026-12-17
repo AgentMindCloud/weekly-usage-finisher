@@ -7,6 +7,7 @@ Public documentation and ideas for the **Weekly Usage Finisher** Grok Bot.
 ## What it does
 - Creates a visual Usage Dashboard on first run (with working Light / Dark / Grok Bot Theme toggle).
 - Shows where your shared weekly Grok pool is going and how much residual is empty.
+- Includes a clean CSS progress ring for residual capacity, placed next to the source breakdown. The ring updates on every quiet daily check.
 - Light mode is a true bright theme; dark mode is premium navy/teal; Grok Bot Theme uses the official soft orange gradient with white Grok Bot character accent.
 - Stays quiet most of the week.
 - At 48 hours and again at 24 hours before reset: if residual is high, it asks whether you want recommendations this week.
@@ -40,7 +41,7 @@ Public documentation and ideas for the **Weekly Usage Finisher** Grok Bot.
 ## Dashboard notes
 - Calm premium background in all three themes.
 - Distinctive readable fonts.
-- Residual capacity highlighted.
+- Residual capacity highlighted with a clean CSS progress ring next to the source breakdown.
 - Source breakdown and days-to-reset.
 - Light mode: bright off-white cards, high contrast.
 - Dark mode: navy/teal with refined accents.
