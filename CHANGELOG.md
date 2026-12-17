@@ -1,7 +1,12 @@
 # Changelog
 
+## v1.3 — 2026-12-17
+- Added professional system prompt (PROMPT.md).
+- Bot instructed with the refined prompt.
+- Suggestion collection via "suggestion: ..." confirmed.
+
 ## v1.2 — 2026-12-17
-- Added in-bot feature request collection. Users can message the bot with “suggestion: …” and it saves the idea to a private Feature Requests note for the owner.
+- Added suggestion collection: users can message "suggestion: ..." and it is saved to a private Feature Requests note.
 
 ## v1.1 — 2026-12-17
 - Fixed light mode to be a true bright theme with high contrast.

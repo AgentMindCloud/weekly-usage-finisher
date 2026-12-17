@@ -32,5 +32,8 @@ The bot saves it to a private “Feature Requests” note for the owner. You can
 
 The owner always decides. The bot never auto-modifies its own core rules or the 99%/100% hard stop.
 
+## System Prompt
+See [PROMPT.md](PROMPT.md) for the professional system prompt used by the bot.
+
 ## License
 MIT — see LICENSE.
