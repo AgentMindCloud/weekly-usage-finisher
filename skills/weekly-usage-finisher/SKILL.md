@@ -11,10 +11,22 @@ A precise, propose-only skill for finishing the shared weekly Grok usage pool pr
 ## What it does
 
 - Creates a visual Usage Dashboard on first run (residual capacity, source breakdown, days to reset).
+- Theme switch with three options: Light, Dark, and Grok Bot Theme (official orange gradient style with white Grok Bot character).
 - Stays quiet most of the week.
 - At 48 hours and again at 24 hours before reset: if residual is high, asks whether the owner wants recommendations.
 - Only proposes tasks if the owner says yes.
 - Never messages earlier than 48 hours unless the owner explicitly asks to start sooner.
+
+## Residual ideas (always available near end of week)
+
+When residual is high and the owner approves recommendations, show at least these four ideas with green click-to-action buttons:
+
+1. Weekly research digest from recent chats
+2. Draft unfinished project outlines
+3. Organize notes into action lists
+4. Generate a short set of social drafts
+
+Each idea has a green “Add this task for the usage finisher” button that adds it to the residual queue.
 
 ## After reset
 

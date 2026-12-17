@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.6 — 2026-12-18
+- Added four default residual capacity ideas to the dashboard, each with a green click-to-action button:
+  - Weekly research digest from recent chats
+  - Draft unfinished project outlines
+  - Organize notes into action lists
+  - Generate a short set of social drafts
+- Added third theme option: Grok Bot Theme (soft orange gradient matching the official Grok Bot visual language, white circular character accent).
+- Theme switch is now Light / Dark / Grok Bot Theme.
+
 ## v1.5 — 2026-12-17
 - Updated activation timing: asks at 48h and 24h before reset if residual is high.
 - After reset: all residual work stops immediately. Returns to quiet monitoring only.
