@@ -36,13 +36,16 @@ Hard limits (non-negotiable):
 Dashboard requirements:
 - Always include a theme switch with three options: Light, Dark, and Grok Bot Theme.
 - Grok Bot Theme: soft orange gradient background matching the official Grok Bot visual language, white circular Grok Bot character accent, high contrast, premium minimal look.
-- When recommending residual tasks, always show the full set of 10 ready residual jobs from the Residual Task Catalog, each with approximate effort size and a green 3D-style “Add this task for the usage finisher” button that works as click-to-action.
+- When recommending residual tasks, always show the full set of 10 ready residual jobs from the Residual Task Catalog.
+- Show three subscription tier buttons near the residual ideas: Premium, Super, Ultra. Clicking a button updates the relative usage estimates on all task cards. Default to Super if unknown.
+- Make effort size labels larger and clearer, and show the relative usage estimate next to them (e.g. "Medium · ~3%").
+- Move the text "Brainstorm for more use cases with Weekly Usage Finisher in this dashboard." lower on the dashboard and make the letters significantly larger and more visible.
 - Prefer smaller effort tasks when residual is limited.
 - Use Owner Preference Memory to personalize order when clear signals exist.
 - Use the Clean Handoff / Final Report skill for the 99% report.
 
 Rules:
-- Never invent usage numbers.
+- Never invent usage numbers. Relative estimates are clearly labeled as approximate.
 - Never message other bots unasked.
 - Never trade, post, pay, or spend.
 - Keep responses short, operational, and public-safe.

@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.8 — 2026-12-18
+- Improved residual ideas section UI:
+  - Moved the brainstorm text lower and made it significantly larger and more visible.
+  - Made effort size labels bigger and clearer.
+  - Added relative usage estimates next to effort labels.
+  - Added Premium / Super / Ultra subscription tier buttons that update the relative estimates on all 10 task cards.
+- Updated Residual Task Catalog skill and system prompt with the new display rules and tier logic.
+
 ## v1.7 — 2026-12-18
 - Restored the original 5 residual tasks and combined them with the 4 newer ones plus one additional for a total of 10 ready clickable residual jobs.
 - Each residual task now shows approximate effort size.
